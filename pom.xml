@@ -26,7 +26,7 @@
     </parent>
 
     <artifactId>dd-validate-dans-bag-cli</artifactId>
-    <version>1.0.2-SNAPSHOT</version>
+    <version>5.0.0-SNAPSHOT</version>
 
     <name>DD Validate Dans Bag Cli</name>
     <description>Command-line client for validating DANS bags</description>
